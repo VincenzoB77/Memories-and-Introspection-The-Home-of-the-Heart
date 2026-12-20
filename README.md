@@ -32,28 +32,40 @@ Il Testo / The Text
 ITALIANO ENGLISH
 
 «Quando tornerai?» “When will you return?”
+
 «Non ha importanza, presto o tardi tornerò.» “It doesn’t matter; sooner or later, I will return.”
+
 «Devi andare per forza?» “Do you really have to go?”
+
 «Devo. È l'unico modo per ritornare.» “I must. It is the only way to return.”
+
 «Non farlo.» “Don’t do it.”
+
 «Parti anche tu, solo così potremo incontrarci.» “You leave too; only then will we be able to meet.”
+
 «E se non riusciremo a ritrovarci?» “And what if we fail to find each other again?”
+
 «Vorrà dire che il viaggio non è ancora compiuto. E che non
 ci saremo persi abbastanza. Non avere timore di andare: solo
 chi viaggia profondamente dentro se stesso non perde la
 bussola che lo può ricondurre a casa.»
+
 “That will mean the journey is not yet complete. And that we
 haven’t lost ourselves enough. Do not be afraid to go: only
 those who travel deeply within themselves never lose the
 compass that can lead them back home.”
+
 «Voglio vivere con te solo in quella casa, non voglio stare in
 nessun altro posto. Ho paura di perderti.»
+
 “I want to live with you only in that home; I don’t want to be
 anywhere else. I’m afraid of losing you.”
+
 «La tua paura è come un macigno che ti trattiene al suolo. La
 vita è mutazione continua, trasformazione. Trasformiamoci
 assieme. La nostra casa sarà il cuore. E lì niente e nessuno è
 perduto.»
+
 “Your fear is like a boulder holding you down to the ground.
 Life is continuous mutation, transformation. Let us transform
 together. Our home will be the heart. And there, nothing and
