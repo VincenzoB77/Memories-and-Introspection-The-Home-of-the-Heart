@@ -79,6 +79,7 @@ Il dialogo mette in scena una dialettica interiore (o
 relazionale) tra il desiderio di sicurezza statica e la necessità
 vitale del cambiamento, dove l'allontanamento diventa la
 condizione paradossale per un incontro autentico.
+
 The dialogue stages an inner (or relational) dialectic between
 the desire for static security and the vital necessity of change,
 where departure becomes the paradoxical condition for an
